@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PAELLA BASEL | Angebot &amp; Preise</title>
-    <meta name="description" content="Angebot und Preise von Paella Basel: Showcooking live bei dir vor Ort oder fertig gekochte Paella in der Paellera geliefert. Valenciana, Vegetariana, Mixta.">
+    <meta name="description" content="Angebot und Preise von Paella Basel: Showcooking — valencianische Paella live gekocht bei dir vor Ort. Valenciana, Vegetariana, Mixta.">
     <link rel="canonical" href="https://www.paellabasel.ch/angebot.html">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta property="og:image" content="https://www.paellabasel.ch/img/og-paella-basel.jpg">
@@ -140,7 +140,7 @@
             letter-spacing: -0.5px;
         }
 
-        /* ── MODEL CARDS (Showcooking / Lieferung) ── */
+        /* ── MODEL CARD (Showcooking) ── */
         .card.model { padding-bottom: 20px; }
         .card.model .card-title { font-size: 1.7rem; }
         .card.model .price-amount { white-space: nowrap; }
@@ -448,21 +448,20 @@
 
         <a href="/" class="back-link" data-i18n="back_link">← Zurück / Back</a>
 
-        <span class="eyebrow" data-i18n="eyebrow">Paella Basel · Showcooking · Lieferung</span>
+        <span class="eyebrow" data-i18n="eyebrow">Paella Basel · Showcooking · Events</span>
         <h1 data-i18n="h1">Angebot<br>u Prise</h1>
 
-        <!-- ── ZWEI MODELLE ── -->
-        <span class="options-label" data-i18n="models_label">Zwei Modelle</span>
+        <!-- ── ANGEBOT ── -->
+        <span class="options-label" data-i18n="models_label">Das Angebot</span>
         <div class="models-wrap">
 
-            <!-- MODELL 1: SHOWCOOKING -->
+            <!-- SHOWCOOKING -->
             <div class="card model">
                 <div class="card-photo">
                     <img src="img/showcooking-servir-800.webp" srcset="img/showcooking-servir-800.webp 800w, img/showcooking-servir-1600.webp 1600w" sizes="(max-width: 588px) calc(100vw - 48px), 540px" width="1600" height="900" style="object-position: 50% 45%" decoding="async" alt="Showcooking: ein Gast bekommt seinen Teller Paella serviert">
                 </div>
                 <div class="card-header">
                     <div>
-                        <span class="card-tag">01</span>
                         <div class="card-title">Showcooking</div>
                         <div class="card-sub" data-i18n="show_sub">Live gekocht bei dir vor Ort</div>
                     </div>
@@ -482,33 +481,6 @@
                 </ul>
             </div>
 
-            <!-- MODELL 2: LIEFERUNG (fertig gekocht) -->
-            <div class="card model alt">
-                <div class="card-photo">
-                    <img src="img/paella-valenciana-800.webp" srcset="img/paella-valenciana-800.webp 800w, img/paella-valenciana-1600.webp 1600w" sizes="(max-width: 588px) calc(100vw - 48px), 540px" width="1600" height="900" loading="lazy" decoding="async" alt="Fertig gekochte Paella Valenciana in der Paellera">
-                </div>
-                <div class="card-header">
-                    <div>
-                        <span class="card-tag blue-tag">02</span>
-                        <div class="card-title" data-i18n="delivery_title">Lieferung</div>
-                        <div class="card-sub" data-i18n="delivery_sub">Fertig gekocht, in der Paellera geliefert</div>
-                    </div>
-                    <div class="card-price">
-                        <span class="price-from" data-i18n="delivery_group">Paella für 6 Pers.</span>
-                        <span class="price-amount">CHF 139</span>
-                        <span class="price-unit" data-i18n="delivery_price_note">Richtpreis</span>
-                    </div>
-                </div>
-                <hr class="card-divider">
-                <span class="section-label" data-i18n="included_label2">Inbegriffen</span>
-                <ul class="includes" data-i18n-list="includes_delivery">
-                    <li>Paella frisch gekocht, in der Paellera</li>
-                    <li>Lieferung in Basel · Abholung auch möglich</li>
-                    <li>Gaskocher &amp; Gasflasche leihweise zum Aufwärmen</li>
-                    <li>Rückgabe des Materials innert 4 Tagen</li>
-                </ul>
-            </div>
-
         </div>
 
         <!-- ── NOTE ── -->
@@ -519,7 +491,7 @@
         </div>
 
         <!-- ── SORTEN ── -->
-        <span class="options-label" data-i18n="options_label">Paellas · Für beide Modelle</span>
+        <span class="options-label" data-i18n="options_label">Paellas zur Auswahl</span>
         <div class="options-wrap">
 
             <!-- VALENCIANA -->
@@ -578,7 +550,7 @@
         <!-- ── CTA ── -->
         <div class="cta-block">
             <span class="cta-label" data-i18n="cta_label">Interesse?</span>
-            <a href="https://wa.me/41772146639?text=Hola!%20Ich%20interessiere%20mich%20f%C3%BCr%20eine%20Paella%20(Showcooking%20%2F%20Lieferung)." class="btn-cta" target="_blank" rel="noopener">
+            <a href="https://wa.me/41772146639?text=Hola!%20Ich%20interessiere%20mich%20f%C3%BCr%20eine%20Paella%20(Showcooking)." class="btn-cta" target="_blank" rel="noopener">
                 <div>
                     <span data-i18n="cta_title">ANFRAGE VIA WHATSAPP</span>
                     <span class="btn-cta-sub" data-i18n="cta_sub">Oder schreib mir · hola@paellabasel.ch</span>
@@ -598,17 +570,12 @@
         const translations = {
             de: {
                 back_link: "← Zurück / Back",
-                eyebrow: "Paella Basel · Showcooking · Lieferung",
+                eyebrow: "Paella Basel · Showcooking · Events",
                 h1: "Angebot<br>u Prise",
-                models_label: "Zwei Modelle",
+                models_label: "Das Angebot",
                 show_sub: "Live gekocht bei dir vor Ort",
                 show_group: "Ab 10–12 Pers.",
-                delivery_title: "Lieferung",
-                delivery_sub: "Fertig gekocht, in der Paellera geliefert",
-                delivery_group: "Paella für 6 Pers.",
-                delivery_price_note: "Richtpreis",
                 included_label: "Inbegriffen",
-                included_label2: "Inbegriffen",
                 includes_show: [
                     "Showcooking live vor Ort",
                     "Alle Zutaten und Material",
@@ -616,14 +583,8 @@
                     "Aufbau, Kochen und Aufräumen",
                     "Emplatado · Service am Tisch"
                 ],
-                includes_delivery: [
-                    "Paella frisch gekocht, in der Paellera",
-                    "Lieferung in Basel · Abholung auch möglich",
-                    "Gaskocher &amp; Gasflasche leihweise zum Aufwärmen",
-                    "Rückgabe des Materials innert 4 Tagen"
-                ],
                 note: "Für grössere Gruppen, mehrere Paellas oder spezielle Anlässe — einfach anfragen. Jedes Event ist anders und wir finden zusammen die beste Lösung. Die Zutaten lassen sich jederzeit an eure Bedürfnisse anpassen. 🥘",
-                options_label: "Paellas · Für beide Modelle",
+                options_label: "Paellas zur Auswahl",
                 valenciana_sub: "Original valencianisches Rezept",
                 vegetariana_sub: "Saisonales Gemüse",
                 mixta_sub: "Fleisch &amp; Meeresfrüchte",
@@ -641,17 +602,12 @@
             },
             en: {
                 back_link: "← Back",
-                eyebrow: "Paella Basel · Showcooking · Delivery",
+                eyebrow: "Paella Basel · Showcooking · Events",
                 h1: "Offer<br>&amp; Pricing",
-                models_label: "Two options",
+                models_label: "The offer",
                 show_sub: "Cooked live at your place",
                 show_group: "From 10–12 guests",
-                delivery_title: "Delivery",
-                delivery_sub: "Ready-cooked, delivered in the paella pan",
-                delivery_group: "Paella for 6 guests",
-                delivery_price_note: "Guide price",
                 included_label: "Included",
-                included_label2: "Included",
                 includes_show: [
                     "Live showcooking on site",
                     "All ingredients and equipment",
@@ -659,14 +615,8 @@
                     "Setup, cooking and cleanup",
                     "Plating · Table service"
                 ],
-                includes_delivery: [
-                    "Freshly cooked paella, in its pan",
-                    "Delivery within Basel · Pickup also possible",
-                    "Gas burner &amp; gas bottle on loan for reheating",
-                    "Equipment returned within 4 days"
-                ],
                 note: "Bigger groups, several paellas, or something special? Just ask. Every event is different and together we'll find the best solution. Ingredients can always be adapted to your needs. 🥘",
-                options_label: "Paellas · For both options",
+                options_label: "Choose your paella",
                 valenciana_sub: "Original Valencian recipe",
                 vegetariana_sub: "Seasonal vegetables",
                 mixta_sub: "Meat &amp; seafood",
@@ -684,17 +634,12 @@
             },
             es: {
                 back_link: "← Volver",
-                eyebrow: "Paella Basel · Showcooking · A domicilio",
+                eyebrow: "Paella Basel · Showcooking · Eventos",
                 h1: "Oferta<br>y Precios",
-                models_label: "Dos modalidades",
+                models_label: "La propuesta",
                 show_sub: "Cocinada en vivo en tu casa",
                 show_group: "Desde 10–12 pers.",
-                delivery_title: "A domicilio",
-                delivery_sub: "Ya hecha, te la llevo en su paellera",
-                delivery_group: "Paella para 6 pers.",
-                delivery_price_note: "Precio orientativo",
                 included_label: "Incluido",
-                included_label2: "Incluido",
                 includes_show: [
                     "Showcooking en vivo, in situ",
                     "Todos los ingredientes y el material",
@@ -702,14 +647,8 @@
                     "Montaje, cocina y recogida",
                     "Emplatado · Servicio en mesa"
                 ],
-                includes_delivery: [
-                    "Paella recién hecha, en su paellera",
-                    "Entrega en Basilea · También para recoger",
-                    "Préstamo de fogón y bombona para recalentar",
-                    "Devolución del material en 4 días"
-                ],
                 note: "¿Grupos más grandes, varias paellas o algo especial? Escríbeme. Cada evento es distinto y juntos encontramos la mejor solución. Los ingredientes se pueden adaptar siempre a vuestras necesidades. 🥘",
-                options_label: "Paellas · Para las dos modalidades",
+                options_label: "Paellas a elegir",
                 valenciana_sub: "Receta valenciana original",
                 vegetariana_sub: "Verduras de temporada",
                 mixta_sub: "Carne y marisco",
