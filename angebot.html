@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="only light">
     <meta name="supported-color-schemes" content="light">
-    <title>PAELLA BASEL | Angebot &amp; Preise</title>
-    <meta name="description" content="Angebot und Preise von Paella Basel: Showcooking — valencianische Paella live gekocht bei dir vor Ort. Valenciana, Vegetariana, Mixta.">
+    <title>Paella Catering Basel: Angebot &amp; Preise | PAELLA BASEL</title>
+    <meta name="description" content="Paella-Showcooking in Basel ab CHF 290 für 10–12 Personen: valencianische Paella live bei dir gekocht, inkl. Zutaten, Material, Aufbau und Service. Valenciana, Vegetariana, Mixta.">
     <link rel="canonical" href="https://www.paellabasel.ch/angebot.html">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta property="og:image" content="https://www.paellabasel.ch/img/og-paella-basel.jpg">
@@ -452,7 +452,7 @@
         <a href="/" class="back-link" data-i18n="back_link">← Zurück / Back</a>
 
         <span class="eyebrow" data-i18n="eyebrow">Paella Basel · Showcooking · Events</span>
-        <h1 data-i18n="h1">Angebot<br>u Prise</h1>
+        <h1 data-i18n="h1">Angebot<br>&amp; Preise</h1>
 
         <!-- ── ANGEBOT ── -->
         <span class="options-label" data-i18n="models_label">Das Angebot</span>
@@ -480,7 +480,7 @@
                     <li>Alle Zutaten und Material</li>
                     <li>An- und Abreise in Basel</li>
                     <li>Aufbau, Kochen und Aufräumen</li>
-                    <li>Emplatado · Service am Tisch</li>
+                    <li>Anrichten · Service am Tisch</li>
                 </ul>
             </div>
 
@@ -574,7 +574,7 @@
             de: {
                 back_link: "← Zurück / Back",
                 eyebrow: "Paella Basel · Showcooking · Events",
-                h1: "Angebot<br>u Prise",
+                h1: "Angebot<br>&amp; Preise",
                 models_label: "Das Angebot",
                 show_sub: "Live gekocht bei dir vor Ort",
                 show_group: "Ab 10–12 Pers.",
@@ -584,7 +584,7 @@
                     "Alle Zutaten und Material",
                     "An- und Abreise in Basel",
                     "Aufbau, Kochen und Aufräumen",
-                    "Emplatado · Service am Tisch"
+                    "Anrichten · Service am Tisch"
                 ],
                 note: "Für grössere Gruppen, mehrere Paellas oder spezielle Anlässe — einfach anfragen. Jedes Event ist anders und wir finden zusammen die beste Lösung. Die Zutaten lassen sich jederzeit an eure Bedürfnisse anpassen. 🥘",
                 options_label: "Paellas zur Auswahl",
@@ -699,12 +699,11 @@
             let lang = 'de';
             try {
                 const saved = localStorage.getItem('pb_lang');
+                // Solo la elección guardada del visitante. Sin autodetección por
+                // navigator.language: Googlebot renderiza con en-US y si no
+                // indexaría la versión inglesa en vez de la alemana.
                 if (saved && translations[saved]) {
                     lang = saved;
-                } else if (navigator.language) {
-                    const nl = navigator.language.toLowerCase();
-                    if (nl.startsWith('en')) lang = 'en';
-                    else if (nl.startsWith('de')) lang = 'de';
                 }
             } catch (e) {}
             applyLanguage(lang);
