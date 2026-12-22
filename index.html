@@ -202,6 +202,30 @@
             text-align: center;
         }
 
+        /* ── VACATION BANNER ── */
+        .vacation-banner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 40px;
+            z-index: 11;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--ink);
+            color: var(--sun);
+            font-weight: 700;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        html:not(.no-vacation) body { padding-top: 96px; }
+        html:not(.no-vacation) .lang-switch { top: 52px; }
+        .no-vacation .vacation-banner { display: none; }
+
         /* ── LANGUAGE SWITCH ── */
         .lang-switch {
             position: fixed;
@@ -720,8 +744,16 @@
             to   { width: 36px; opacity: 1; }
         }
     </style>
+    <script>
+        /* Aviso de vacaciones: desaparece solo a partir del 29.12.2026 (hora de Basilea) */
+        if (Date.now() >= Date.parse('2026-12-29T00:00:00+01:00')) {
+            document.documentElement.classList.add('no-vacation');
+        }
+    </script>
 </head>
 <body>
+
+    <div class="vacation-banner" role="status" data-i18n="vacation">Ferien bis und mit 28. Dezember</div>
 
     <canvas id="rice-canvas"></canvas>
 
@@ -877,6 +909,7 @@
         /* ── LANGUAGE SWITCHER ── */
         const translations = {
             de: {
+                vacation: "Ferien bis und mit 28. Dezember",
                 eyebrow: "Showcooking · Events · Feste",
                 descriptor: "Valencianische Paella",
                 location_tag: "Live gekocht bei dir",
@@ -928,6 +961,7 @@
                 copyright: "&copy; 2026 PAELLA BASEL | BASEL, CH"
             },
             en: {
+                vacation: "On holiday through 28 December",
                 eyebrow: "Showcooking · Events · Parties",
                 descriptor: "Valencian Paella",
                 location_tag: "Cooked live at your place",
@@ -979,6 +1013,7 @@
                 copyright: "&copy; 2026 PAELLA BASEL | BASEL, CH"
             },
             es: {
+                vacation: "De vacaciones hasta el 28 de diciembre",
                 eyebrow: "Showcooking · Eventos · Fiestas",
                 descriptor: "Paella Valenciana",
                 location_tag: "Cocinada en vivo en tu casa",
